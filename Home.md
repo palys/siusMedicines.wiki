@@ -10,4 +10,4 @@ Projekt zostanie zrealizowany z wykorzystaniem spring-webmvc.
 Projekt został podzielony na następujące iteracje:   
 1. Backend z dopuszczalnymi brakami funkcjonalności - do 21.05  
 2. Webowy frontend z dopuszczalnymi niedoróbkami, dokończenie backendu - do 4.06  
-3. Mobilna aplikacja, dokończenie webu - do 18.06
+3. Mobilna aplikacja, dokończenie webowego frontendu - do 18.06
