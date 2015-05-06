@@ -5,3 +5,4 @@ Celem projektu jest stworzenie oprogramowania ułatwiającego zażywanie leków.
 
 System będzie się składał z części backendowej - bazy danych i serwera, frontendowej - strony internetowej oraz klienta na telefon (Android). Część mobilna będzie przeznaczona dla pacjenta.  
 
+Projekt zostanie zrealizowany z wykorzystaniem spring-webmvc.
